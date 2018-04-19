@@ -78,7 +78,7 @@ After installing *HDF5-parallel*, [download](https://pypi.python.org/pypi/h5py),
 (py27) @maple>> export HDF5_DIR=/path/to/hdf5/parallel
 (py27) @maple>> pip install --no-binary=tables --no-deps tables
 ```
-*numexpr* is another of dependency of *pandas*, so install it before install *pandas*.
+*numexpr* is another of dependency of *pandas*, so installing it before install *pandas*.
 ```bash
 (py27) @maple>> pip install --no-binary=numexpr --no-deps numexpr
 (py27) @maple>> pip install --no-binary=pandas --no-deps pandas
